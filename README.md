@@ -1,0 +1,1 @@
+Heyy, I'm learning stats as of I have my exam XD
